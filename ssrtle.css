@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* body{
+    width: 600px;
+    margin-left: 350px;
+    margin-top: 80px;
+    border: 2px solid black;
+    border-radius: 15px;
+} */
+.mobile {
+    width: 300px;
+    margin: 40px auto;
+    height: 520px;
+    border: 5px solid black;
+    border-radius: 40px;
+    border-top-style: ridge;
+
+}
+
+header {
+    background-color: #075E54;
+    /* width: 275px; */
+    border-radius: 35px 35px 0px 0px;
+    padding: 18px;
+    color: white;
+    font-size: 1.2em;
+    padding-bottom: 0;
+}
+
+.header-upperpart {
+    display: flex;
+    justify-content: space-between;
+    margin: .3em;
+    align-items: center;
+
+}
+
+.header-top-icons {
+    display: flex;
+    align-items: center;
+
+}
+
+.header-top-icons i {
+    margin: 0px 0px 0px 18px;
+}
+
+.header-lowerpart {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+}
+
+.header-lowerpart span {
+    padding: 0px 0px 16px;
+}
+
+
+.chats {
+    display: flex;
+    align-items: center;
+    margin:6px;
+}
+.chat-container{
+    margin: 16px;
+    
+}
+.profile {
+    margin: 8px;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.text{
+    margin: 8px;
+}
+.name{
+    font-size:18px ;
+    padding-bottom: 5px;
+    font-weight: 500;
+}
+.message{
+    font-size: 15px;
+    color: gray;
+}
